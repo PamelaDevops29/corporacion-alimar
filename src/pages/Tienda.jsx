@@ -1,5 +1,10 @@
 import React from "react";
-        
+
+// 👇 Importa las imágenes igual que en Footer, Banner y Productos
+import extractor from "/img/EXTRACTOR-A-PRESION.jpg";
+import arandela from "/img/ARANDELA-ESTRELLA.jpg";
+import horno from "/img/HORNO-ELECTRICO-ECOLOGICO-IMPORTADO.jpg";
+
 export default function Tienda() {
   return (
     <section className="tienda">
@@ -7,7 +12,7 @@ export default function Tienda() {
       <div className="tienda-grid">
 
         <div className="tienda-card">
-          <img src="/img/EXTRACTOR-A-PRESION.jpg" alt="Extractor a presión" />
+          <img src={extractor} alt="Extractor a presión" />
           <h3>Extractor a presión</h3>
           <p>
             Herramienta especializada para extracción y reparación automotriz.  
@@ -17,7 +22,7 @@ export default function Tienda() {
         </div>
 
         <div className="tienda-card">
-          <img src="/img/ARANDELA-ESTRELLA.jpg" alt="Arandela estrella" />
+          <img src={arandela} alt="Arandela estrella" />
           <h3>Arandela estrella</h3>
           <p>
             Consumible automotriz de alta calidad.  
@@ -27,7 +32,7 @@ export default function Tienda() {
         </div>
 
         <div className="tienda-card">
-          <img src="/img/HORNO-ELECTRICO-ECOLOGICO-IMPORTADO.jpg" alt="Horno eléctrico ecológico" />
+          <img src={horno} alt="Horno eléctrico ecológico" />
           <h3>Horno eléctrico ecológico</h3>
           <p>
             Innovación en equipos automotrices.  
